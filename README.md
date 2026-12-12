@@ -1,16 +1,45 @@
-## Hi there 👋
+Hi, I'm Divya Dharshini 👋
 
-<!--
-**divyadharshinidheepalakshmi18-cyber/divyadharshinidheepalakshmi18-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Biomedical Engineering Student | Healthcare Technology | Data Science & AI
 
-Here are some ideas to get you started:
+I'm a third-year Biomedical Engineering student interested in developing technology-driven solutions for healthcare challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests lie at the intersection of Biomedical Engineering, Artificial Intelligence, Medical Devices, and Data Science.
+
+🔬 Areas of Interest
+
+- Healthcare AI & Medical Image Analysis
+- Biomedical Instrumentation
+- Medical Device Technology
+- Machine Learning & Data Analytics
+- IoT-based Healthcare Solutions
+
+💻 Technical Skills
+
+- Programming: Python
+- Data Science: Pandas, NumPy, Matplotlib, Seaborn
+- Machine Learning: Scikit-learn
+- Tools: Jupyter Notebook, Google Colab, Git, GitHub
+- Hardware: Arduino, ESP32
+
+🚀 Featured Projects
+
+- StrokeFusion Assist – AI-based stroke triage prototype using CT and MRI imaging.
+- Jal Nethra – IoT-based water monitoring and leakage management concept.
+- Traffic Accident Analysis – Exploratory analysis of US accident data.
+- Bank Marketing Classifier – Decision Tree-based classification.
+- Titanic EDA – Data cleaning and exploratory data analysis.
+
+📚 Currently Learning
+
+- Advanced Python & Machine Learning
+- AI applications in Healthcare
+- Biomedical Signal and Image Processing
+- Data Analytics
+
+🤝 Connect With Me
+
+- LinkedIn: "Divya Dharshini" (https://www.linkedin.com/in/divyadharshini-dheepalakshmi/)
+- GitHub: "@divyadharshinidheepalakshmi18-cyber" (https://github.com/divyadharshinidheepalakshmi18-cyber)
+
+"Exploring technology, building solutions, and learning through every project."
